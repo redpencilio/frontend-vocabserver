@@ -96,5 +96,10 @@
     "ember-resources": "^5.6.3",
     "ember-unused-components": "^1.2.0",
     "vocab-search-search-bar": "github:vlizBE/vocabserver-webcomponent#4b4f1e53de4ec4d35852603c8a4de1a2fbc0c14d"
+   },
+  "overrides": {
+    "ember-cli-clipboard": {
+      "ember-modifier": "^3.2.7"
+    }
   }
 }
